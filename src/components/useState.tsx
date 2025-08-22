@@ -1,0 +1,11 @@
+import {useState} from 'react'
+
+function Counter() {
+  const [count,setCount] = useState<number | string>(0);
+
+  return (
+    <button onClick={() => setCount(typeof count === 'number' ? count + 1: '')}>{count}</button>
+  )
+}
+
+export {Counter}
